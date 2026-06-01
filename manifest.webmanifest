@@ -1,0 +1,16 @@
+{
+  "name": "Waifu Gacha Corporate",
+  "short_name": "WGC",
+  "description": "A local-first fan gacha management game.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#f5f7fb",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
