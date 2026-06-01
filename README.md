@@ -1,0 +1,2 @@
+# gacha-waifu-korporat
+wdadada
